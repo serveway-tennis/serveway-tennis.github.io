@@ -148,6 +148,10 @@ th { background: var(--cream-100); color: var(--green-800); font-weight: 700; wh
 .note { color: var(--muted); font-size: 14px; margin-top: 10px; }
 
 /* 운영진 */
+.staff-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.staff-strip .chip { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.staff-strip .role { display: block; color: var(--yellow-700); font-weight: 800; font-size: 12px; letter-spacing: 0.04em; }
+.staff-strip .name { display: block; font-size: 17px; font-weight: 800; color: var(--green-800); }
 .person .role { color: var(--yellow-700); font-weight: 800; font-size: 13px; letter-spacing: 0.04em; }
 .person .name { font-size: 20px; font-weight: 800; margin: 2px 0 6px; }
 

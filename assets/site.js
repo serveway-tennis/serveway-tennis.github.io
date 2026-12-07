@@ -81,6 +81,10 @@
       '<p class="tagline">' + c.tagline + '</p><p class="intro">' + c.intro + "</p></div>" +
       "</div></div>" +
       '<main><div class="wrap">' +
+      "<section>" + title(D.staff.year + "년 운영진") +
+      '<div class="staff-strip">' + D.staff.people.map(function (p) {
+        return '<div class="chip"><span class="role">' + p.role + '</span><span class="name">' + p.name + "</span></div>";
+      }).join("") + '</div><p class="note"><a href="staff.html">맡은 일과 운영진 혜택 보기</a></p></section>' +
       "<section>" + title("한눈에 보기") +
       cards(c.facts, "g4", function (f) {
         return '<div class="card fact"><div class="label">' + f.label + '</div><div class="value">' + f.value + "</div></div>";
@@ -101,11 +105,7 @@
       pageHead("활동", "서브웨이가 주로 하는 활동과 모이는 코트입니다.") +
       '<main><div class="wrap">' +
       "<section>" + title("정기 모임") +
-      '<div class="table-wrap"><table><tr><th>요일</th><th>시간</th><th>코트</th><th>비고</th></tr>' +
-      a.regular.map(function (r) {
-        return "<tr><td><strong>" + r.day + "</strong></td><td>" + r.time + "</td><td>" + r.place + "</td><td>" + r.note + "</td></tr>";
-      }).join("") + "</table></div>" +
-      '<p class="note">' + a.regularNote + "</p></section>" +
+      '<div class="notice"><strong>매주 일요일 21시, 서브웨이 공지방에서 한 주 일정을 확인하세요.</strong><br>' + a.regularNote + "</div></section>" +
       "<section>" + title("주요 활동") +
       cards(a.kinds, "g3", function (k) {
         return '<div class="card"><h3>' + k.title + "</h3><p>" + k.body + "</p></div>";

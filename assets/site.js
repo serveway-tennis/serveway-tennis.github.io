@@ -88,7 +88,7 @@
       "<section>" + title(D.staff.year + "년 운영진") +
       '<div class="staff-strip">' + D.staff.people.map(function (p) {
         return '<div class="chip"><span class="role">' + p.role + '</span><span class="name">' + p.name + "</span></div>";
-      }).join("") + '</div><p class="note"><a href="staff.html">맡은 일과 운영진 혜택 보기</a></p></section>' +
+      }).join("") + '</div><p class="note"><a href="staff.html">운영진 상세정보 보기</a></p></section>' +
       "<section>" + title("바로 가기") +
       cards(links, "g3", function (l) {
         return '<a class="card link" href="' + l.href + '"><h3>' + l.t + "</h3><p>" + l.d + "</p></a>";
@@ -160,16 +160,16 @@
       cards(s.people, "g3", function (p) {
         return '<div class="card person"><div class="role">' + p.role + '</div><div class="name">' + p.name + "</div><p>" + p.duty + "</p></div>";
       }) + "</section>" +
+      "<section>" + title("운영진 구성과 임기") +
+      cards(s.how, "g3", function (h) {
+        return '<div class="card"><h3>' + h.title + "</h3><p>" + h.body + "</p></div>";
+      }) +
+      '<p class="note">' + s.howNote + ' <a href="rules.html">회칙 보기</a></p></section>' +
       "<section>" + title("운영진 혜택") +
       '<p class="sec-desc">' + s.benefitsNote + "</p>" +
       cards(s.benefits, "g2", function (b) {
         return '<div class="card"><h3>' + b.title + badge(b.pending) + "</h3><p>" + b.body + "</p></div>";
       }) + "</section>" +
-      "<section>" + title("운영진은 이렇게 정합니다") +
-      cards(s.how, "g3", function (h) {
-        return '<div class="card"><h3>' + h.title + "</h3><p>" + h.body + "</p></div>";
-      }) +
-      '<p class="note">' + s.howNote + ' <a href="rules.html">회칙 보기</a></p></section>' +
       "</div></main>"
     );
   }

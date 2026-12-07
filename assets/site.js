@@ -81,14 +81,14 @@
       '<p class="tagline">' + c.tagline + '</p><p class="intro">' + c.intro + "</p></div>" +
       "</div></div>" +
       '<main><div class="wrap">' +
+      "<section>" + title("클럽 정보") +
+      cards(c.facts, "g4", function (f) {
+        return '<div class="card fact"><div class="label">' + f.label + '</div><div class="value">' + f.value + "</div></div>";
+      }) + "</section>" +
       "<section>" + title(D.staff.year + "년 운영진") +
       '<div class="staff-strip">' + D.staff.people.map(function (p) {
         return '<div class="chip"><span class="role">' + p.role + '</span><span class="name">' + p.name + "</span></div>";
       }).join("") + '</div><p class="note"><a href="staff.html">맡은 일과 운영진 혜택 보기</a></p></section>' +
-      "<section>" + title("한눈에 보기") +
-      cards(c.facts, "g4", function (f) {
-        return '<div class="card fact"><div class="label">' + f.label + '</div><div class="value">' + f.value + "</div></div>";
-      }) + "</section>" +
       "<section>" + title("바로 가기") +
       cards(links, "g3", function (l) {
         return '<a class="card link" href="' + l.href + '"><h3>' + l.t + "</h3><p>" + l.d + "</p></a>";

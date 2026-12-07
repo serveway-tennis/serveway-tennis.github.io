@@ -32,6 +32,7 @@
     links += D.tennisDrawUrl
       ? '<a class="ext" href="' + D.tennisDrawUrl + '" target="_blank" rel="noopener">TennisDraw</a>'
       : '<a class="ext off" title="링크 준비 중">TennisDraw</a>';
+    if (D.joinFormUrl) links += '<a class="ext" href="' + D.joinFormUrl + '" target="_blank" rel="noopener">가입신청서</a>';
     return (
       '<header class="site-header"><div class="wrap">' +
       '<a class="brand" href="index.html"><img src="assets/favicon.png" alt=""><span>' + D.club.nameEn + "</span></a>" +
@@ -74,6 +75,7 @@
     var draw = D.tennisDrawUrl
       ? '<a class="card link" href="' + D.tennisDrawUrl + '" target="_blank" rel="noopener"><h3>TennisDraw</h3><p>월례대회 대진과 기록</p></a>'
       : '<a class="card link off"><h3>TennisDraw</h3><p>월례대회 대진과 기록 (링크 준비 중)</p></a>';
+    if (D.joinFormUrl) draw += '<a class="card link" href="' + D.joinFormUrl + '" target="_blank" rel="noopener"><h3>가입신청서</h3><p>지인 가입 시 작성하는 신청서</p></a>';
     return (
       '<div class="hero"><div class="wrap">' +
       '<img src="assets/logo.png" alt="서브웨이 로고">' +
